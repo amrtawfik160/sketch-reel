@@ -1,3 +1,6 @@
+<!-- moved-to-skills -->
+> **This repository has moved.** The skill now lives in [`amrtawfik160/skills`](https://github.com/amrtawfik160/skills/tree/main/skills/sketch-reel). This repository is archived and no longer updated. Install with `npx skills add amrtawfik160/skills --skill sketch-reel`.
+
 # sketch-reel
 
 A [Claude Code](https://claude.com/claude-code) skill that makes vertical 9:16 explainer reels (Instagram Reels, TikTok, Shorts) that look like someone drawing the story live on an [Excalidraw](https://excalidraw.com) board.
